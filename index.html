@@ -11,7 +11,9 @@
 <meta property="og:url" content="https://omatuutori.fi/">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#174a30">
+<link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.bunny.net">
 <link href="https://fonts.bunny.net/css?family=poppins:700,800|inter:400,500,600&display=swap" rel="stylesheet">
 <style>
@@ -21,8 +23,8 @@
   body { background: var(--havu); font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif; color: #fff; -webkit-font-smoothing: antialiased; }
   main { position: relative; overflow: hidden; min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; padding: 28px 24px 56px; }
   header { position: relative; width: 100%; max-width: 1180px; margin: 0 auto; }
-  .logo { font-family: Poppins, sans-serif; font-weight: 700; font-size: 28px; letter-spacing: -0.01em; }
-  .logo span { color: var(--hattara); }
+  .logo { display: inline-block; line-height: 0; }
+  .logo svg { height: 36px; width: auto; display: block; }
   .hero { position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; width: 100%; max-width: 1104px; margin: 0 auto; padding: 48px 0 56px; gap: 44px; }
   .lead { margin: 0; max-width: 860px; font-size: 24px; line-height: 1.5; font-weight: 500; color: rgb(255 255 255 / 0.85); }
   h1 { margin: 0; font-family: Poppins, sans-serif; font-weight: 800; font-size: clamp(46px, 8vw, 87px); line-height: 1.1; letter-spacing: -0.025em; }
@@ -35,7 +37,7 @@
   .contact a:hover, .contact a:focus-visible { color: #fff; }
   @media (max-width: 640px) {
     main { padding: 20px 20px 40px; }
-    .logo { font-size: 24px; }
+    .logo svg { height: 30px; }
     .hero { gap: 32px; padding: 40px 0 48px; }
     .lead { font-size: 19px; }
     .soon { font-size: 24px; }
@@ -47,7 +49,7 @@
 <body>
 <main>
   <header>
-    <div class="logo">omatuutor<span>i</span></div>
+    <a class="logo" href="/" aria-label="Omatuutori"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-15.31 -89.96 608.83 145.16" role="img" aria-label="Omatuutori"><path d="M3.4 -27.7Q3.4 -36.2 7.15 -42.7Q10.9 -49.2 17.4 -52.75Q23.9 -56.3 31.9 -56.3Q39.9 -56.3 46.4 -52.75Q52.9 -49.2 56.65 -42.7Q60.4 -36.2 60.4 -27.7Q60.4 -19.2 56.55 -12.7Q52.7 -6.2 46.15 -2.65Q39.6 0.9 31.5 0.9Q23.5 0.9 17.1 -2.65Q10.7 -6.2 7.05 -12.7Q3.4 -19.2 3.4 -27.7ZM46 -27.7Q46 -35.6 41.85 -39.85Q37.7 -44.1 31.7 -44.1Q25.7 -44.1 21.65 -39.85Q17.6 -35.6 17.6 -27.7Q17.6 -19.8 21.55 -15.55Q25.5 -11.3 31.5 -11.3Q35.3 -11.3 38.65 -13.15Q42 -15 44 -18.7Q46 -22.4 46 -27.7Z M162.2 -32.5V0H148.2V-30.6Q148.2 -37.1 144.9 -40.55Q141.6 -44 135.9 -44Q130.2 -44 126.85 -40.55Q123.5 -37.1 123.5 -30.6V0H109.5V-30.6Q109.5 -37.1 106.2 -40.55Q102.9 -44 97.2 -44Q91.4 -44 88.05 -40.55Q84.7 -37.1 84.7 -30.6V0H70.7V-55.4H84.7V-48.7Q87.4 -52.2 91.65 -54.2Q95.9 -56.2 101 -56.2Q107.5 -56.2 112.6 -53.45Q117.7 -50.7 120.5 -45.6Q123.2 -50.4 128.35 -53.3Q133.5 -56.2 139.5 -56.2Q149.7 -56.2 155.95 -49.95Q162.2 -43.7 162.2 -32.5Z M197.2 -56.3Q203.4 -56.3 208.05 -53.8Q212.7 -51.3 215.5 -47.5V-55.4H229.6V0H215.5V-8.1Q212.8 -4.2 208.05 -1.65Q203.3 0.9 197.1 0.9Q190.1 0.9 184.35 -2.7Q178.6 -6.3 175.25 -12.85Q171.9 -19.4 171.9 -27.9Q171.9 -36.3 175.25 -42.8Q178.6 -49.3 184.35 -52.8Q190.1 -56.3 197.2 -56.3ZM200.8 -44Q196.9 -44 193.6 -42.1Q190.3 -40.2 188.25 -36.55Q186.2 -32.9 186.2 -27.9Q186.2 -22.9 188.25 -19.15Q190.3 -15.4 193.65 -13.4Q197 -11.4 200.8 -11.4Q204.7 -11.4 208.1 -13.35Q211.5 -15.3 213.5 -18.95Q215.5 -22.6 215.5 -27.7Q215.5 -32.8 213.5 -36.45Q211.5 -40.1 208.1 -42.05Q204.7 -44 200.8 -44Z M259.6 -43.9V-17.1Q259.6 -14.3 260.95 -13.05Q262.3 -11.8 265.5 -11.8H272V0H263.2Q245.5 0 245.5 -17.2V-43.9H238.9V-55.4H245.5V-69.1H259.6V-55.4H272V-43.9Z M334.4 -55.4V0H320.3V-7Q317.6 -3.4 313.25 -1.35Q308.9 0.7 303.8 0.7Q297.3 0.7 292.3 -2.05Q287.3 -4.8 284.45 -10.15Q281.6 -15.5 281.6 -22.9V-55.4H295.6V-24.9Q295.6 -18.3 298.9 -14.75Q302.2 -11.2 307.9 -11.2Q313.7 -11.2 317 -14.75Q320.3 -18.3 320.3 -24.9V-55.4Z M400.5 -55.4V0H386.4V-7Q383.7 -3.4 379.35 -1.35Q375 0.7 369.9 0.7Q363.4 0.7 358.4 -2.05Q353.4 -4.8 350.55 -10.15Q347.7 -15.5 347.7 -22.9V-55.4H361.7V-24.9Q361.7 -18.3 365 -14.75Q368.3 -11.2 374 -11.2Q379.8 -11.2 383.1 -14.75Q386.4 -18.3 386.4 -24.9V-55.4Z M430.6 -43.9V-17.1Q430.6 -14.3 431.95 -13.05Q433.3 -11.8 436.5 -11.8H443V0H434.2Q416.5 0 416.5 -17.2V-43.9H409.9V-55.4H416.5V-69.1H430.6V-55.4H443V-43.9Z M449.6 -27.7Q449.6 -36.2 453.35 -42.7Q457.1 -49.2 463.6 -52.75Q470.1 -56.3 478.1 -56.3Q486.1 -56.3 492.6 -52.75Q499.1 -49.2 502.85 -42.7Q506.6 -36.2 506.6 -27.7Q506.6 -19.2 502.75 -12.7Q498.9 -6.2 492.35 -2.65Q485.8 0.9 477.7 0.9Q469.7 0.9 463.3 -2.65Q456.9 -6.2 453.25 -12.7Q449.6 -19.2 449.6 -27.7ZM492.2 -27.7Q492.2 -35.6 488.05 -39.85Q483.9 -44.1 477.9 -44.1Q471.9 -44.1 467.85 -39.85Q463.8 -35.6 463.8 -27.7Q463.8 -19.8 467.75 -15.55Q471.7 -11.3 477.7 -11.3Q481.5 -11.3 484.85 -13.15Q488.2 -15 490.2 -18.7Q492.2 -22.4 492.2 -27.7Z M547.9 -56.2V-41.5H544.2Q537.6 -41.5 534.25 -38.4Q530.9 -35.3 530.9 -27.6V0H516.9V-55.4H530.9V-46.8Q533.6 -51.2 537.95 -53.7Q542.3 -56.2 547.9 -56.2Z M571.3 -55.4V0H557.3V-55.4Z" fill="#FFFFFF"/><path d="M555.8 -70.2Q555.8 -73.7 558.25 -76.05Q560.7 -78.4 564.4 -78.4Q568.1 -78.4 570.55 -76.05Q573 -73.7 573 -70.2Q573 -66.7 570.55 -64.35Q568.1 -62 564.4 -62Q560.7 -62 558.25 -64.35Q555.8 -66.7 555.8 -70.2Z" fill="#FCA2CF"/><path d="M2 8C40 2 80 2 100 6C120 10 160 4 198 6" transform="translate(-5.90 10.38) scale(2.9500)" fill="none" stroke="#FCA2CF" stroke-width="2.541" stroke-linecap="round"/></svg></a>
   </header>
 
   <section class="hero">
